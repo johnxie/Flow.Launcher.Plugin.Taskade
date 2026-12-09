@@ -8,6 +8,12 @@ Taskade is an AI-native workspace where Taskade Genesis turns one prompt into a 
 
 Type `pm install Taskade` in Flow Launcher.
 
+Before the store lists the plugin, install the release directly:
+
+```
+pm install https://github.com/johnxie/Flow.Launcher.Plugin.Taskade/releases/download/v1.0.0/Flow.Launcher.Plugin.Taskade.zip
+```
+
 ## Settings
 
 Open Flow Launcher Settings > Plugins > Taskade:
