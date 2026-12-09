@@ -1,0 +1,12 @@
+{
+    "ID": "16630af1-df52-4026-be85-0a3a6b434e9d",
+    "ActionKeyword": "tk",
+    "Name": "Taskade",
+    "Description": "Search the tasks of a Taskade project and open the project",
+    "Author": "John Xie",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://github.com/johnxie/Flow.Launcher.Plugin.Taskade",
+    "IcoPath": "Images\\app.png",
+    "ExecuteFileName": "main.py"
+}

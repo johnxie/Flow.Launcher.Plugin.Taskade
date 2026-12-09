@@ -1,0 +1,16 @@
+body:
+  - type: textBlock
+    attributes:
+      description: Search the tasks of one Taskade project. Create a personal access token in Taskade under Settings > API (https://www.taskade.com/settings/api).
+  - type: passwordBox
+    attributes:
+      name: token
+      label: Personal access token
+      description: The token starts with tskdp_
+      defaultValue: ""
+  - type: input
+    attributes:
+      name: projectId
+      label: Project ID or URL
+      description: The project to search. Paste the project URL (https://www.taskade.com/d/...) or its ID.
+      defaultValue: ""
